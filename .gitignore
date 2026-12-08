@@ -5,7 +5,6 @@ build/
 CMakeSettings.json
 /CMakeUserPresets.json
 
-
 # CMake build output
 build/
 cmake-build-*/
