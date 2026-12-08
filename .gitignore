@@ -4,3 +4,21 @@ build/
 .vs/
 CMakeSettings.json
 /CMakeUserPresets.json
+
+
+# CMake build output
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Visual Studio Code local settings (optional)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
