@@ -3,7 +3,7 @@
 
 #include <SDL3/SDL.h>
 #define VOLK_IMPLEMENTATION
-#include <volk.h>
+#include <Volk/volk.h>
 #define VMA_IMPLEMENTATION
 #include <vma/vk_mem_alloc.h>
 
@@ -576,8 +576,14 @@ void Application::destroySwapchain()
 
 VkShaderModule Application::createShaderModule(const std::string &fileName, shaderc_shader_kind kind) const
 {
-	// read shader file from disk
-	const std::string shaderPath = "src/shaders/" + fileName;
+	const char *basePath = SDL_GetBasePath();
+	if (!basePath)
+	{
+		showError("Unable to determine application directory");
+		return nullptr;
+	}
+	const std::string shaderPath = std::string(basePath) + "shaders/" + fileName;
+
 	const std::string src = readTextFile(shaderPath);
 	if (src.empty())
 	{

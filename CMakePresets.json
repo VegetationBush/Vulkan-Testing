@@ -8,26 +8,15 @@
       "binaryDir": "${sourceDir}/out/build/${presetName}",
       "installDir": "${sourceDir}/out/install/${presetName}",
       "cacheVariables": {
-        "CMAKE_C_COMPILER": "cl.exe",
-        "CMAKE_CXX_COMPILER": "cl.exe"
+        "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
+        "SDL3_DIR": "C:/Libraries/SDL3-devel-3.4.22-mingw/SDL3-3.4.22/x86_64-w64-mingw32/lib/cmake/SDL3",
+        "glm_DIR": "C:/msys64/ucrt64/share/glm"
       },
       "condition": {
         "type": "equals",
         "lhs": "${hostSystemName}",
         "rhs": "Windows"
-      }
-    },
-    {
-      "name": "mingw",
-      "displayName": "MinGW UCRT64 + SDL3",
-      "generator": "MinGW Makefiles",
-      "binaryDir": "${sourceDir}/build",
-      "cacheVariables": {
-        "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
-        "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
-        "CMAKE_MAKE_PROGRAM": "C:/msys64/ucrt64/bin/mingw32-make.exe",
-        "SDL3_DIR": "C:/Libraries/SDL3-devel-3.4.22-mingw/SDL3-3.4.22/x86_64-w64-mingw32/lib/cmake/SDL3",
-        "glm_DIR": "C:/msys64/ucrt64/share/glm"
       }
     },
     {
