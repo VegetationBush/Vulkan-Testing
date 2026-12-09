@@ -59,5 +59,31 @@
         "CMAKE_BUILD_TYPE": "Release"
       }
     }
+  ],
+  "buildPresets": [
+    {
+      "name": "x64-debug-build",
+      "displayName": "Build x64 Debug",
+      "configurePreset": "x64-debug",
+      "targets": ["vulkanapp"]
+    },
+    {
+      "name": "x64-release-build",
+      "displayName": "Build x64 Release",
+      "configurePreset": "x64-release",
+      "targets": ["vulkanapp"]
+    },
+    {
+      "name": "x86-debug-build",
+      "displayName": "Build x86 Debug",
+      "configurePreset": "x86-debug",
+      "targets": ["vulkanapp"]
+    },
+    {
+      "name": "x86-release-build",
+      "displayName": "Build x86 Release",
+      "configurePreset": "x86-release",
+      "targets": ["vulkanapp"]
+    }
   ]
 }

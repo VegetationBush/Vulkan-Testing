@@ -311,7 +311,7 @@ bool Application::findGraphicsQueue()
 	for (int currentFamIdx = 0; currentFamIdx < queueFamProps.size(); currentFamIdx++)
 	{
 		// ensure it has presentation support
-		VkBool32 hasPresentSupport = false;
+		VkBool32 hasPresentSupport{false};
 		vkGetPhysicalDeviceSurfaceSupportKHR(physicalDevice, currentFamIdx, surface, &hasPresentSupport);
 
 		const auto &props = queueFamProps[currentFamIdx];
@@ -861,7 +861,7 @@ void Application::render()
 		createSwapchain(width, height);
 		requireSwapchainRecreate = false;
 	}
-
+	
 	const uint32_t frameResIndex = frameIndex++ % MaxFramesInFlight;
 	const uint64_t signalValue = nextSignalValue++;
 	const uint64_t waitValue = signalValue - MaxFramesInFlight;
